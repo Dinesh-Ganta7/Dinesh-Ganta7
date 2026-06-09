@@ -10,7 +10,7 @@
 
 ## 🙋 About Me
 
-I'm a passionate **Senior Software Developer** with **5+ years** of professional experience in building robust, scalable applications. I love crafting clean code and delivering exceptional solutions that make an impact.
+I'm a passionate **Senior Software Developer** with **nearly 5 years** of professional experience in building robust, scalable applications. I love crafting clean code and delivering exceptional solutions that make an impact.
 
 - 🎯 **Focused** on Full-Stack Development with Java, SpringBoot, Angular & React
 - 🚀 **Driven** by solving complex problems and optimizing performance
